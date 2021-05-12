@@ -1,5 +1,6 @@
 # Docker
 
+// TODO: Dockercompose file erstellen, damit die db ueber eine file und nicht ueber einen command erstellt wird
 ## First run
 Wenn ihr Docker installiert habt:
 - erstellt einen ordner, in dem die Datenbank persistiert werden soll
