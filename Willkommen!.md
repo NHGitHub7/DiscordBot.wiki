@@ -1,1 +1,0 @@
-Willkommen zum DiscordBot Wiki!
