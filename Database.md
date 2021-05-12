@@ -40,9 +40,9 @@ connString.Append("Server=localhost;")
 
 Ziel in der Zukunft soll es sein 
 1. Unsere `config.json` mit einem Datenbank Eintrag zu fuellen der zur Laufzeit einmal am Anfang gelesen wird und dann die Verbindung fuer jede SQL anfrage aufzubauen
-> #24
+> [#24](https://github.com/NHGitHub7/DiscordBot/issues/24)
 2. Einen Connection-Pool aufzubauen, um unnoetigen Overhead zu vermeiden.
-> #23
+> [#23](https://github.com/NHGitHub7/DiscordBot/issues/23)
 
 ## SQL ausfuehren
 
