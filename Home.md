@@ -1,3 +1,2 @@
 # Willkommen
-
-- <https://github.com/NHGitHub7/DiscordBot/wiki/Willkommen>
+Willkommen in DiscordBot Wiki!
