@@ -15,7 +15,7 @@ public IConfigurationBuilder Builder()`
 
 In dieser ist wird unter `.AddJsonFile("config.json", optional: false);` angegeben welche JSON-Datei gemeint ist.
 
-WICHTIG: Die Datei muss unter Properties > Copy Output Directory == Copy if newer stehen!
+WICHTIG: Die Datei muss unter _Properties > Copy Output Directory == Copy if newer_ stehen!
 
 **Objekt-Methode:**
 
