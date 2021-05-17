@@ -1,6 +1,6 @@
 ## .gittemplate
 
-Um uns zu helfen verständliche Commitmessages zu schreiben, haben wir uns darauf geeinigt das gittemplate zu anzupassen.
+Um uns zu helfen verständliche Commitmessages zu schreiben, haben wir uns darauf geeinigt das gittemplate anzupassen.
 dies geht mit:
 (im root-directory von unserem repo)
 ```cmd
