@@ -1,7 +1,7 @@
 ## .gittemplate
 
 Um uns zu helfen verständliche Commitmessages zu schreiben, haben wir uns darauf geeinigt das gittemplate anzupassen.
-dies geht mit:
+Dies geht mit:
 (im root-directory von unserem repo)
 ```cmd
 git config --local commit.template C:\path\to\our\repo\.gittemplate
