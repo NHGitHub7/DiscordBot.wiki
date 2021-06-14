@@ -5,7 +5,7 @@ Eine Methode um Daten aus der `config.json` zu holen, ist `ConfigurationHelper.c
 **Builder()-Methode:**
 
 ```C#
-public IConfigurationBuilder Builder()`
+public IConfigurationBuilder Builder()
     {
       var builder = new ConfigurationBuilder().SetBasePath(Directory.GetCurrentDirectory()).AddJsonFile("config.json", optional: false);
 
