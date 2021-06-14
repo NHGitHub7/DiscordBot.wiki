@@ -43,7 +43,7 @@ class OAuthorization
 
 Für jeden "Sektor" in der JSON-Datei müssen Properties angelegt werden. Hier wird für jeden Wert eine Propertie angelegt. Die Klasse wird so wie der Sektor in der JSON-Datei genannt.
 
-Falls der "Sektor" nur einen einzigen Wert hält und keine "Sub-Sektoren" geplant sind, kann auch die Methode (Reiter: "Objekt-Methode:") so umgeschrieben werden, dass ein einzelner Datentyp zurückgegeben wird (Bsp.: string, int). Es muss nicht für einzelne Werte eine ganze Klasse erstellt werden. Bedeutet die Klasse mit den Properties entfällt in diesem Fall.
+Falls der "Sektor" nur einen einzigen Wert hält und keine "Sub-Sektoren" geplant sind, kann auch die Methode (Reiter: "Objekt-Methode:") so umgeschrieben werden, dass ein einzelner Datentyp zurückgegeben wird (Bsp.: string, int). Es muss nicht für einzelne Werte eine ganze Klasse erstellt werden. Bedeutet, die Klasse mit den Properties entfällt in diesem Fall.
 
 # Daten aus den Properties auslesen
 
