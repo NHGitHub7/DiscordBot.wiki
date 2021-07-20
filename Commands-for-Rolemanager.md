@@ -1,4 +1,4 @@
-Hier stehen alle Commands die für den Rolemanager wichtig/vorhanden sind.
+# Hier stehen alle Commands die für den Rolemanager wichtig/vorhanden sind.
 
 !listroles Command Usage: !listroles Info: List of all current Roles + passwords and if they are active.
 !createrole Command Usage: !createrolewithpw {rolename} {password} {active default: true} Info: Saves new Role with a password to your DB.
