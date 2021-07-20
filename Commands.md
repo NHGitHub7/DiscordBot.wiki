@@ -1,0 +1,1 @@
+!listroles Command Usage: !listroles Info: List of all current Roles + passwords and if they are active.
