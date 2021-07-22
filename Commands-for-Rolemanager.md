@@ -8,6 +8,6 @@ _Hier stehen alle Commands die für den Rolemanager wichtig/vorhanden sind._
 
 `!updaterole` Command Usage: `!updaterole {rolename} {password} {active default: true}` Info: Updates Password of existing Role in your DB.
 
-`!deleterole` Command Usage: `!deleterole {rolename} {password}` Info: It deletes a custom Role in your DB with its password.
+`!deleterole` Command Usage: `!deleterole {rolename} {password}` Info: It deletes a custom Role in your DB with its password. You wont get a reply
 
 `!setactive` Command Usage: `!setactive {rolename} {active:true/false}` Info: Activate a Role or deactivate, if its active the password can be used for new Members else it can't.
