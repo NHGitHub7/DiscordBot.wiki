@@ -7,4 +7,7 @@ Wie man ein Schimpfwort registriert:
 `!cussAdd`
 
 Wie man ein Schimpfwort aus der Datenbank registriert:
-`!cussRm`
+`!cussRm
+
+Gestrikte User werden gebannt. Man kann gebannte User unter den Server Einstellungen wieder entbannen.
+Strikes werden nicht zurückgesetzt.
