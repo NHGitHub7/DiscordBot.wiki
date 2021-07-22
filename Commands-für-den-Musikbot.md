@@ -23,4 +23,4 @@ Alternativ kann auch eine Playlist (z.B. von YouTube) gewählt werden, hier werd
 
 **Wie man die Wiedergabe beendet:**
 
-`!pause`
+`!stop`
