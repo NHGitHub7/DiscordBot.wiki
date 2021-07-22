@@ -17,3 +17,7 @@ Falls ein Command Neuerstellt werden soll muss dieser vorher gelöscht werden, z
 **Wie man einen Command aufruft:**
 
 `!ccUse {Titel}`
+
+**Wie man eine Übersicht über bereits vorhandene Commands ausgibt:**
+
+`!ccList`
