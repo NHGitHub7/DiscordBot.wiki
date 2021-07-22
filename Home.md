@@ -6,6 +6,7 @@ Willkommen in DiscordBot Wiki!
 2. [CustomCommands](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-CustomCommands)
 3. [Musikbot](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-den-Musikbot)
 4. [Schimpfwörter-Blacklist](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-die-Schimpfw%C3%B6rterliste)
+5. [STFU](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-for-STFU)
 
 
 ## Config
