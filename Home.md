@@ -5,6 +5,7 @@ Willkommen in DiscordBot Wiki!
 1. [Rolemanager](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-for-Rolemanager)
 2. [CustomCommands](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-CustomCommands)
 3. [Musikbot](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-den-Musikbot)
+4. [Schimpfwörter-Blacklist](https://github.com/NHGitHub7/DiscordBot/wiki/Commands-f%C3%BCr-die-Schimpfw%C3%B6rterliste)
 
 
 ## Config
