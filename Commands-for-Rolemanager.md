@@ -4,9 +4,9 @@ _Hier stehen alle Commands die für den Rolemanager wichtig/vorhanden sind._
 
 `!listroles` Command Usage: `!listroles` Info: List of all current Roles + passwords and if they are active.
 
-`!createrole` Command Usage: `!createrolewithpw {rolename} {password} {active default: true}` Info: Saves new Role with a password to your DB.
+`!createrole` Command Usage: `!createrole {rolename} {password} {active default: true}` Info: Saves new Role with a password to your DB.
 
-`!updaterole` Command Usage: `!updaterolewithpw {rolename} {password} {active default: true}` Info: Updates Password of existing Role in your DB.
+`!updaterole` Command Usage: `!updaterole {rolename} {password} {active default: true}` Info: Updates Password of existing Role in your DB.
 
 `!deleterole` Command Usage: `!deleterole {rolename} {password}` Info: It deletes a custom Role in your DB with its password.
 
